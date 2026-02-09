@@ -1,0 +1,72 @@
+{
+  "dataRoles": [
+    {
+      "displayName": "Date",
+      "name": "date",
+      "kind": "Grouping",
+      "description": "Date field for the X axis"
+    },
+    {
+      "displayName": "Values",
+      "name": "measure",
+      "kind": "Measure",
+      "description": "Numeric measure for the Y axis"
+    }
+  ],
+  "dataViewMappings": [
+    {
+      "categorical": {
+        "categories": {
+          "for": {
+            "in": "date"
+          }
+        },
+        "values": {
+          "select": [
+            {
+              "bind": {
+                "to": "measure"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "objects": {
+    "lineSettings": {
+      "displayName": "Line Settings",
+      "properties": {
+        "lineColor": {
+          "displayName": "Line Color",
+          "type": {
+            "fill": {
+              "solid": {
+                "color": true
+              }
+            }
+          }
+        },
+        "lineThickness": {
+          "displayName": "Line Thickness",
+          "type": {
+            "numeric": true
+          }
+        },
+        "showArea": {
+          "displayName": "Show Area Fill",
+          "type": {
+            "bool": true
+          }
+        },
+        "showDots": {
+          "displayName": "Show Data Points",
+          "type": {
+            "bool": true
+          }
+        }
+      }
+    }
+  },
+  "privileges": []
+}

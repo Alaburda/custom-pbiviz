@@ -1,0 +1,96 @@
+.visual-container {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+/* ── filter button bar ─────────────────────────────── */
+.filter-bar {
+    display: flex;
+    gap: 4px;
+    padding: 4px 8px;
+    flex-shrink: 0;
+    background: #fafafa;
+    border-bottom: 1px solid #e8e8e8;
+}
+
+.filter-btn {
+    border: 1px solid #d0d0d0;
+    border-radius: 4px;
+    background: #fff;
+    color: #444;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 3px 10px;
+    cursor: pointer;
+    transition: all 0.15s ease;
+    line-height: 1.4;
+
+    &:hover {
+        background: #e8f0fe;
+        border-color: #a0b4d0;
+    }
+
+    &.active {
+        background: #0078D4;
+        color: #fff;
+        border-color: #0078D4;
+    }
+}
+
+/* ── chart area ────────────────────────────────────── */
+.chart-area {
+    flex: 1;
+    min-height: 0;
+    overflow: hidden;
+}
+
+/* ── axes ──────────────────────────────────────────── */
+.axis {
+    text {
+        font-size: 10px;
+        fill: #666;
+    }
+    line, path {
+        stroke: #ccc;
+    }
+}
+
+.grid {
+    line {
+        stroke: #eee;
+    }
+    path {
+        stroke: none;
+    }
+}
+
+/* ── line & area ───────────────────────────────────── */
+.line-path {
+    stroke-linejoin: round;
+    stroke-linecap: round;
+}
+
+.area-fill {
+    pointer-events: none;
+}
+
+.dot {
+    transition: r 0.12s ease;
+}
+
+/* ── tooltip ───────────────────────────────────────── */
+.focus-line {
+    pointer-events: none;
+}
+
+.focus-dot {
+    pointer-events: none;
+}
+
+.tip-group {
+    pointer-events: none;
+}

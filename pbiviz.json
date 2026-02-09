@@ -1,0 +1,24 @@
+{
+  "visual": {
+    "name": "customPbiviz",
+    "displayName": "Custom Visual",
+    "guid": "customPbivizAAFF1234567890ABCDEF",
+    "visualClassName": "Visual",
+    "version": "1.0.0.0",
+    "description": "A custom Power BI visual",
+    "supportUrl": "https://github.com",
+    "gitHubUrl": ""
+  },
+  "apiVersion": "5.11.0",
+  "author": {
+    "name": "Author",
+    "email": "author@example.com"
+  },
+  "assets": {
+    "icon": "assets/icon.png"
+  },
+  "style": "style/visual.less",
+  "capabilities": "capabilities.json",
+  "dependencies": null,
+  "stringResources": []
+}
